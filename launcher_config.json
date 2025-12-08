@@ -1,0 +1,32 @@
+{
+    "server_name": "Eloria.pl",
+    "current_version": "1.0.0", 
+    "description": "Latest game client",
+    "github_username": "tomasz1337",
+    "github_repository": "client",
+    "client_zip_filename": "Eloria.pl 15.11.zip",
+    "auto_install_updates": false,
+    
+    "enable_auto_update": true,
+    "auto_install_launcher_updates": false,
+    "launcher_github_username": "zzz",
+    "launcher_github_repository": "zzz",
+    "current_launcher_version": "2.0.0",
+    
+    "protected_folders": [
+        "minimap",
+        "conf", 
+        "characterdata",
+        "screenshots"
+    ],
+    
+    "enable_minimap_downloads": false,
+    "custom_minimaps": {
+        "Full World Map": "https://github.com/example-user/tibia-client/releases/download/maps/worldmap.zip",
+        "PvP Areas": "https://github.com/example-user/tibia-client/releases/download/maps/pvp.zip"
+    },
+    
+    "check_for_updates_on_startup": true,
+    "show_changelog": false,
+    "backup_before_update": true
+}
